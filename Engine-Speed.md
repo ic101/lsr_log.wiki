@@ -10,5 +10,5 @@ Signal conditioning will be tricky here as testing with a working machine is nec
 
 The software will assume clean signal and capture the leading edges. The leading edges, and a time measurement will generate the RPM value, which will be logged with a timestamp. 
 
-Sub 3ms may be a bit fast for simple polling. This is likely the fastest signal in the system.
+Sub 3ms may be a bit fast for simple polling. This is likely the fastest signal monitored the system.
 
