@@ -1,7 +1,7 @@
 **The Primary Goal** of this project is to provide some basic metrics for land speed racing using an embedded system. 
 
 On track data will be logged for: <br>
-&ensp;- Wheel Speeds<br>
+&ensp;- [Wheel Speeds](https://github.com/ic101/lsr_log/wiki/Wheel-Speeds)<br>
 &ensp;- Acceleration<br>
 &ensp;- Engine RPM<br>
 &ensp;- Time<br>
