@@ -13,6 +13,7 @@ tr + d + tf < 16.666ms <br>
 
 <img src="http://ic101.blog/git_wiki/wheel_pulse.jpg">
 
+Rising edges in conjunction with the measured time will be used to determine the rps, which will be logged
 
 
 
