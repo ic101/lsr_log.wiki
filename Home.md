@@ -3,7 +3,7 @@
 On track data will be logged for: <br>
 &ensp;- [Wheel Speeds](https://github.com/ic101/lsr_log/wiki/Wheel-Speeds)<br>
 &ensp;- [Acceleration](https://github.com/ic101/lsr_log/wiki/Accelerometer)<br>
-&ensp;- Engine RPM<br>
+&ensp;- [Engine RPM](https://github.com/ic101/lsr_log/wiki/Engine-Speed)<br>
 &ensp;- Time<br>
 
 <b>Hardware</b> is undecided as of 6/18/21. Specs for necessary rates of inputs and outputs will be outlined in this wiki prior to software development. Any custom board spins may have additional hardware I/O for future stages of development.
