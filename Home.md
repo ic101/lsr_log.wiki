@@ -2,7 +2,7 @@
 
 On track data will be logged for: <br>
 &ensp;- [Wheel Speeds](https://github.com/ic101/lsr_log/wiki/Wheel-Speeds)<br>
-&ensp;- Acceleration<br>
+&ensp;- [Acceleration](https://github.com/ic101/lsr_log/wiki/Accelerometer)<br>
 &ensp;- Engine RPM<br>
 &ensp;- Time<br>
 
