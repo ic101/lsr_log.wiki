@@ -6,7 +6,9 @@ On track data will be logged for: <br>
 &ensp;- RPM<br>
 &ensp;- Time<br>
 
-<b>Hardware</b> is undecided as of 6/18/21 specs for necessary rates of inputs and outputs will be outlined in this wiki prior to software development. Any custom board spins may have additional hardware I/O for future stages of development.
+<b>Hardware</b> is undecided as of 6/18/21. Specs for necessary rates of inputs and outputs will be outlined in this wiki prior to software development. Any custom board spins may have additional hardware I/O for future stages of development.
 
 <b>Software</b> in lsr_log will stick to logging the above four metrics such that a human can analyze them.
+
+While some parameters will target general use, this project was initially created for a race motorcycle named 'Eve' which may be referred to within this wiki. The target speed is ~100mph. 
 
